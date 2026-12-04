@@ -1,16 +1,16 @@
-[![ARCKHÉ AI-inema-mockups — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/ARCKHÉ AI-inema-mockups/)
+[![ARCKHÉ AI-ARCKHÉ-mockups — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/ARCKHÉ AI-ARCKHÉ-mockups/)
 
-# ARCKHÉ AI-inema-mockups — ARCKHÉ AI
+# ARCKHÉ AI-ARCKHÉ-mockups — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/ARCKHÉ AI-inema-mockups/
+**URL:** https://linnoff88-dev.github.io/ARCKHÉ AI-ARCKHÉ-mockups/
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/ARCKHÉ AI-inema-mockups/)
-- [Repositório](https://github.com/linnoff88-dev/ARCKHÉ AI-inema-mockups)
+- [Página publicada](https://linnoff88-dev.github.io/ARCKHÉ AI-ARCKHÉ-mockups/)
+- [Repositório](https://github.com/linnoff88-dev/ARCKHÉ AI-ARCKHÉ-mockups)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/ARCKHÉ AI-inema-mockups](https://github.com/linnoff88-dev/ARCKHÉ AI-inema-mockups)
+ARCKHÉ AI · [linnoff88-dev/ARCKHÉ AI-ARCKHÉ-mockups](https://github.com/linnoff88-dev/ARCKHÉ AI-ARCKHÉ-mockups)
