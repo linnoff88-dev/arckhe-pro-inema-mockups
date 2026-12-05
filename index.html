@@ -1,147 +1,73 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>pro.ARCKHÉ AI — Estilos de layout</title>
-<style>
-:root{
-  --bg:oklch(0.18 0.012 255); --panel:oklch(0.215 0.012 255); --raised:oklch(0.235 0.012 255);
-  --border:oklch(0.30 0.012 255); --border-strong:oklch(0.40 0.014 255);
-  --ink:oklch(0.95 0.008 250); --muted:oklch(0.70 0.014 250); --faint:oklch(0.55 0.014 250);
-  --accent:oklch(0.74 0.11 222);
-  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif;
-  --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--sans);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;
-  min-height:100vh;display:flex;align-items:center;justify-content:center;padding:48px 24px;line-height:1.5}
-.box{max-width:900px;width:100%}
-.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase}
-h1{font-size:30px;font-weight:650;letter-spacing:-.01em;margin:10px 0 6px}
-.lead{color:var(--muted);font-size:15px;max-width:64ch}
-.lead b{color:var(--ink)}
-.sec{margin-top:32px}
-.sec .lbl{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:12px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.c{position:relative;display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--border);
-  border-radius:12px;padding:18px 18px 18px 64px;transition:border-color .16s,background .16s,transform .16s}
-.c:hover{border-color:var(--border-strong);background:var(--raised);transform:translateY(-2px)}
-.c .no{position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:9px;
-  display:grid;place-items:center;font-family:var(--mono);font-size:15px;font-weight:600;
-  color:var(--accent);background:oklch(0.74 0.11 222 / .12);border:1px solid oklch(0.74 0.11 222 / .3)}
-.c .t{display:flex;align-items:center;gap:8px}
-.c .tag{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.04em}
-.c .badge{margin-left:auto;font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;
-  color:var(--faint);border:1px solid var(--border);border-radius:6px;padding:2px 7px}
-.c h2{font-size:17px;font-weight:600;margin:9px 0 5px}
-.c p{color:var(--muted);font-size:13px;line-height:1.45}
-.c .go{margin-top:12px;font-size:13px;font-weight:600;color:var(--accent)}
-.foot{margin-top:32px;font-family:var(--mono);font-size:12px;color:var(--faint)}
-@media(max-width:620px){.row{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-<div class="box">
-  <span class="kicker">pro.ARCKHÉ AI · evolução do ARCKHÉ AI</span>
-  <h1>Estilos de layout</h1>
-  <p class="lead">Mesma estrutura em todos: <b>Dashboard Pro</b> — topbar + sidebar (Navegar / Trilhas / Comunidade) + grade + coluna de atualizações. Só muda a <b>linguagem visual</b>. Cada estilo tem um <b>número</b> — me diz por ele (ex.: "vamos com a 4"). Busca e filtros funcionam em todos.</p>
-
-  <div class="sec">
-    <div class="lbl">★ Páginas oficiais — estilo 5 (Dark Ink) com todos os dados do ARCKHÉ AI</div>
-    <div class="row">
-      <a class="c" href="proARCKHÉ AI.html" style="border-color:var(--accent)">
-        <span class="no" style="color:var(--accent)">★</span>
-        <div class="t"><span class="tag">pro.ARCKHÉ AI</span><span class="badge">Aberto</span></div>
-        <h2>Catálogo aberto</h2>
-        <p>190 cursos (busca + filtro), 54 projetos, atualizações e repositórios. Acesso livre. Seções: Cursos · Projetos · Atualizações · Comunidade.</p>
-        <div class="go">Abrir →</div>
-      </a>
-      <a class="c" href="proARCKHÉ AI.html" style="border-color:var(--accent)">
-        <span class="no" style="color:var(--accent)">🔒</span>
-        <div class="t"><span class="tag">ARCKHÉ AI</span><span class="badge">Com portão</span></div>
-        <h2>Área Pro (autenticada)</h2>
-        <p>Mesma página, com portão: se o cookie de vencimento for válido, abre; senão mostra a tela de login + propaganda. "Entrar com Google" (protótipo) libera por 30 dias.</p>
-        <div class="go">Abrir →</div>
-      </a>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="lbl">Clean futurista · Apple</div>
-    <div class="row">
-      <a class="c" href="pro-c-futurist.html">
-        <span class="no">1</span>
-        <div class="t"><span class="tag">estilo</span><span class="badge">Clean Futurist</span></div>
-        <h2>Clean Futurist</h2>
-        <p>Escuro frio e preciso, alto contraste, acento elétrico, rótulos mono, linha-acento animada. Legível.</p>
-        <div class="go">Abrir →</div>
-      </a>
-      <a class="c" href="pro-c-cupertino.html">
-        <span class="no">2</span>
-        <div class="t"><span class="tag">estilo</span><span class="badge">Cupertino</span></div>
-        <h2>Cupertino (Apple)</h2>
-        <p>Claro, pill buttons, cards com scroll-reveal (fade-up Apple) e hover com escala, azul Apple.</p>
-        <div class="go">Abrir →</div>
-      </a>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="lbl">Awwwards · profissional</div>
-    <div class="row">
-      <a class="c" href="pro-c-editorial.html">
-        <span class="no">3</span>
-        <div class="t"><span class="tag">estilo</span><span class="badge">Editorial</span></div>
-        <h2>Editorial</h2>
-        <p>Swiss/estúdio: serifa Fraunces, grade com fios, acento vermelhão. Claro, magazine.</p>
-        <div class="go">Abrir →</div>
-      </a>
-      <a class="c" href="pro-c-atelier.html">
-        <span class="no">4</span>
-        <div class="t"><span class="tag">estilo</span><span class="badge">Atelier</span></div>
-        <h2>Atelier</h2>
-        <p>Agência luxe: Bricolage Grotesque, charcoal quente + ouro velho. Escuro, premium.</p>
-        <div class="go">Abrir →</div>
-      </a>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="lbl">Refinado · impeccable</div>
-    <div class="row">
-      <a class="c" href="pro-c-ink.html">
-        <span class="no">5</span>
-        <div class="t"><span class="tag">estilo</span><span class="badge">Dark Ink</span></div>
-        <h2>Dark Ink</h2>
-        <p>Escuro sóbrio, um acento contido, bordas hairline, sem glow. Cara de Linear/Stripe.</p>
-        <div class="go">Abrir →</div>
-      </a>
-      <a class="c" href="pro-c-light.html">
-        <span class="no">6</span>
-        <div class="t"><span class="tag">estilo</span><span class="badge">Light Studio</span></div>
-        <h2>Light Studio</h2>
-        <p>Claro editorial, papel quente, título em serifa, acento azul. Máxima legibilidade.</p>
-        <div class="go">Abrir →</div>
-      </a>
-    </div>
-  </div>
-
-  <div class="sec">
-    <div class="lbl">Neon inicial</div>
-    <div class="row">
-      <a class="c" href="pro-layout-c.html">
-        <span class="no">7</span>
-        <div class="t"><span class="tag">estilo</span><span class="badge">Neon</span></div>
-        <h2>Neon</h2>
-        <p>Identidade neon do ARCKHÉ AI (navy/ciano/roxo, glow, grid). Ponto de partida.</p>
-        <div class="go">Abrir →</div>
-      </a>
-    </div>
-  </div>
-
-  <p class="foot">ARCKHÉ · protótipo interno · 7 estilos, 1 estrutura</p>
-</div>
-</body>
-</html>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>pro.ARCKHÉ AI — Estilos de layout</title> <style>:root{--bg:oklch(0.18 0.012 255);--panel:oklch(0.215 0.012 255);--raised:oklch(0.235 0.012 255);--border:oklch(0.30 0.012 255);--border-strong:oklch(0.40 0.014 255);--ink:oklch(0.95 0.008 250);--muted:oklch(0.70 0.014 250);--faint:oklch(0.55 0.014 250);--accent:oklch(0.74 0.11 222);--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif;--mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace}*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--sans);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:48px 24px;line-height:1.5}.box{max-width:900px;width:100%}.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--accent);text-transform:uppercase}h1{font-size:30px;font-weight:650;letter-spacing:-.01em;margin:10px 0 6px}.lead{color:var(--muted);font-size:15px;max-width:64ch}.lead b{color:var(--ink)}.sec{margin-top:32px}.sec .lbl{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:12px}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.c{position:relative;display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px 18px 18px 64px;transition:border-color .16s,background .16s,transform .16s}.c:hover{border-color:var(--border-strong);background:var(--raised);transform:translateY(-2px)}.c .no{position:absolute;left:18px;top:18px;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font-family:var(--mono);font-size:15px;font-weight:600;color:var(--accent);background:oklch(.74 .11 222 / .12);border:1px solid oklch(.74 .11 222 / .3)}.c .t{display:flex;align-items:center;gap:8px}.c .tag{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.04em}.c .badge{margin-left:auto;font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--faint);border:1px solid var(--border);border-radius:6px;padding:2px 7px}.c h2{font-size:17px;font-weight:600;margin:9px 0 5px}.c p{color:var(--muted);font-size:13px;line-height:1.45}.c .go{margin-top:12px;font-size:13px;font-weight:600;color:var(--accent)}.foot{margin-top:32px;font-family:var(--mono);font-size:12px;color:var(--faint)}@media(max-width:620px){.row{grid-template-columns:1fr}}/* arckhe-reading-controls */html[data-theme=papel]{--bg:#F6F1E7;--bg2:#EFE8D8;--panel:#FFFFFF;--ink:#2A2620;--ink-soft:#463F33;--muted:#736A58;--faint:#9A9182;--line:#E4DAC7;--line2:#D7CBB2;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-theme=sepia]{--bg:#ECE0C9;--bg2:#E4D6BB;--panel:#F5ECD7;--ink:#43331F;--ink-soft:#5A4A34;--muted:#7C6A50;--faint:#9C8A6C;--line:#D8C8A9;--line2:#C9B792;--accent:#6C67BD;--accent-ink:#FFFFFF;--warm:#AA85B1}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-line-width="62"],html[data-line-width=estreito] .wrap{max-width:920px}html[data-line-width="70"],html[data-line-width=largo] .wrap{max-width:1240px}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="box"> <span class="kicker">pro.ARCKHÉ AI · evolução do ARCKHÉ AI</span> <h1>Estilos de layout</h1> <p class="lead">Mesma estrutura em todos: <b>Dashboard Pro</b> — topbar + sidebar (Navegar / Trilhas / Comunidade) + grade + coluna de atualizações. Só muda a <b>linguagem visual</b>. Cada estilo tem um <b>número</b> — me diz por ele (ex.: "vamos com a 4"). Busca e filtros funcionam em todos.</p> <div class="sec"> <div class="lbl">★ Páginas oficiais — estilo 5 (Dark Ink) com todos os dados do ARCKHÉ AI</div> <div class="row"> <a class="c" href="proARCKHÉ AI.html" style="border-color:var(--accent)"> <span class="no" style="color:var(--accent)">★</span> <div class="t"><span class="tag">pro.ARCKHÉ AI</span><span class="badge">Aberto</span></div> <h2>Catálogo aberto</h2> <p>190 cursos (busca + filtro), 54 projetos, atualizações e repositórios. Acesso livre. Seções: Cursos · Projetos · Atualizações · Comunidade.</p> <div class="go">Abrir →</div> </a> <a class="c" href="proARCKHÉ AI.html" style="border-color:var(--accent)"> <span class="no" style="color:var(--accent)">🔒</span> <div class="t"><span class="tag">Arckhé</span><span class="badge">Com portão</span></div> <h2>Área Pro (autenticada)</h2> <p>Mesma página, com portão: se o cookie de vencimento for válido, abre; senão mostra a tela de login + propaganda. "Entrar com Google" (protótipo) libera por 30 dias.</p> <div class="go">Abrir →</div> </a> </div> </div> <div class="sec"> <div class="lbl">Clean futurista · Apple</div> <div class="row"> <a class="c" href="pro-c-futurist.html"> <span class="no">1</span> <div class="t"><span class="tag">estilo</span><span class="badge">Clean Futurist</span></div> <h2>Clean Futurist</h2> <p>Escuro frio e preciso, alto contraste, acento elétrico, rótulos mono, linha-acento animada. Legível.</p> <div class="go">Abrir →</div> </a> <a class="c" href="pro-c-cupertino.html"> <span class="no">2</span> <div class="t"><span class="tag">estilo</span><span class="badge">Cupertino</span></div> <h2>Cupertino (Apple)</h2> <p>Claro, pill buttons, cards com scroll-reveal (fade-up Apple) e hover com escala, azul Apple.</p> <div class="go">Abrir →</div> </a> </div> </div> <div class="sec"> <div class="lbl">Awwwards · profissional</div> <div class="row"> <a class="c" href="pro-c-editorial.html"> <span class="no">3</span> <div class="t"><span class="tag">estilo</span><span class="badge">Editorial</span></div> <h2>Editorial</h2> <p>Swiss/estúdio: serifa Fraunces, grade com fios, acento vermelhão. Claro, magazine.</p> <div class="go">Abrir →</div> </a> <a class="c" href="pro-c-atelier.html"> <span class="no">4</span> <div class="t"><span class="tag">estilo</span><span class="badge">Atelier</span></div> <h2>Atelier</h2> <p>Agência luxe: Bricolage Grotesque, charcoal quente + ouro velho. Escuro, premium.</p> <div class="go">Abrir →</div> </a> </div> </div> <div class="sec"> <div class="lbl">Refinado · impeccable</div> <div class="row"> <a class="c" href="pro-c-ink.html"> <span class="no">5</span> <div class="t"><span class="tag">estilo</span><span class="badge">Dark Ink</span></div> <h2>Dark Ink</h2> <p>Escuro sóbrio, um acento contido, bordas hairline, sem glow. Cara de Linear/Stripe.</p> <div class="go">Abrir →</div> </a> <a class="c" href="pro-c-light.html"> <span class="no">6</span> <div class="t"><span class="tag">estilo</span><span class="badge">Light Studio</span></div> <h2>Light Studio</h2> <p>Claro editorial, papel quente, título em serifa, acento azul. Máxima legibilidade.</p> <div class="go">Abrir →</div> </a> </div> </div> <div class="sec"> <div class="lbl">Neon inicial</div> <div class="row"> <a class="c" href="pro-layout-c.html"> <span class="no">7</span> <div class="t"><span class="tag">estilo</span><span class="badge">Neon</span></div> <h2>Neon</h2> <p>Identidade neon do ARCKHÉ AI (navy/ciano/roxo, glow, grid). Ponto de partida.</p> <div class="go">Abrir →</div> </a> </div> </div> <p class="foot">ARCKHÉ · protótipo interno · 7 estilos, 1 estrutura</p> </div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
